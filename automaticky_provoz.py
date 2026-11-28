@@ -59,6 +59,7 @@ LOKOMOTIVY = {
     5: {"nazev": "Brejlovec", "funkce": {"houkacka": 10}},
     6: {"nazev": "Banán", "funkce": {"houkacka": 10}},
     7: {"nazev": "Vectron", "funkce": {"houkacka": 3}},
+    8: {"nazev": "Taurus", "funkce": {"houkacka": 2}},
 }
 
 # Výchozí nastavení provozu - ve webové aplikaci se dá měnit za běhu
